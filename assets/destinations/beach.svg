@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c8c9cb"/><stop offset="1" stop-color="#eeeeee"/></linearGradient></defs>
+<rect width="1000" height="680" fill="url(#g)"/>
+<circle cx="790" cy="150" r="75" fill="#f6f6f6"/>
+<path d="M0 560 L220 320 L390 530 L610 240 L1000 575 V680 H0 Z" fill="#7b7f84"/>
+<path d="M0 600 L240 430 L420 570 L640 375 L1000 610 V680 H0 Z" fill="#aeb1b5"/>
+<path d="M410 680 L480 410 H520 L600 680 Z" fill="#55585c"/>
+<path d="M500 440 V640" stroke="#e7e7e7" stroke-width="7" stroke-dasharray="25 25"/>
+<rect x="50" y="520" width="900" height="105" rx="18" fill="#292b2e" opacity=".85"/>
+<text x="80" y="560" font-family="Arial" font-size="32" font-weight="700" fill="#fff">Coastal Retreat</text>
+<text x="80" y="596" font-family="Arial" font-size="13" font-weight="700" letter-spacing="3" fill="#ddd">BEACH</text>
+</svg>
